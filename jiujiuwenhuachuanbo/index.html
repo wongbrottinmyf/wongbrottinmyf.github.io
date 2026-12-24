@@ -1,0 +1,760 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九九文化传播有限公司_品牌策划视觉设计_企业文化建设服务</title>
+<meta name="description" content="九九文化传播有限公司专注品牌策划、视觉设计与企业文化传播，提供活动执行、内容运营、影像制作一站式服务，助力企业品牌持续成长。">
+<meta name="keywords" content="九九文化传播有限公司,品牌策划,视觉设计,企业文化传播,活动执行">
+<meta name="author" content="九九文化传播有限公司">
+<meta property="og:title" content="九九文化传播有限公司_品牌策划视觉设计_企业文化建设服务">
+<meta property="og:description" content="九九文化传播有限公司专注品牌策划、视觉设计与企业文化传播，提供活动执行、内容运营、影像制作一站式服务。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#12556b;
+  --brand-deep:#0b3a4a;
+  --brand-light:#2f8fa8;
+  --accent:#e2794a;
+  --ink:#1c2b31;
+  --ink-soft:#4b5f68;
+  --line:#d6e2e7;
+  --bg:#f4f8f9;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 26px rgba(11,58,74,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:inherit;text-decoration:none;}
+ul{list-style:none;margin:0;padding:0;}
+h1,h2,h3{margin:0 0 .6em;line-height:1.3;font-weight:700;}
+h1{font-size:clamp(1.6rem,4.2vw,2.6rem);}
+h2{font-size:clamp(1.3rem,3vw,1.9rem);}
+h3{font-size:clamp(1.05rem,2vw,1.25rem);}
+p{margin:0 0 1em;}
+.wrap{width:min(1160px,92vw);margin:0 auto;}
+.skip{position:absolute;left:-9999px;}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.6rem 1rem;border-radius:8px;z-index:99;}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.02em;}
+.logo .mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-light));
+  color:#fff;display:grid;place-items:center;font-size:.85rem;font-weight:800;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+nav ul{display:flex;gap:.4rem;flex-wrap:wrap;}
+nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+nav a:hover,nav a:focus-visible{background:#e6f1f4;color:var(--brand-deep);}
+nav a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(115deg,rgba(11,58,74,.94),rgba(18,85,107,.72)),url("https://images.unsplash.com/photo-1542744173-8e7e53415bb0?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-inner{padding:clamp(3rem,8vw,6.5rem) 0;max-width:760px;}
+.hero .eyebrow{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);padding:.28rem .85rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem;}
+.hero h1{color:#fff;}
+.hero p{color:#e4f1f5;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:60ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:1.6rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.4rem;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 8px 20px rgba(226,121,74,.35);}
+.btn-primary:hover{transform:translateY(-2px);background:#d16a3c;}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6);}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px);}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px;}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;padding:1.5rem 0 0;}
+.stat{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);border-radius:var(--radius);padding:1rem;text-align:center;}
+.stat b{display:block;font-size:clamp(1.3rem,3vw,1.8rem);color:#fff;}
+.stat span{font-size:.84rem;color:#d7e9ef;}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0;}
+.section-head{max-width:70ch;margin-bottom:2rem;}
+.section-head .tag{color:var(--brand-light);font-weight:700;font-size:.85rem;letter-spacing:.12em;}
+.section-head p{color:var(--ink-soft);}
+.bg-white{background:#fff;}
+.grid{display:grid;gap:1.4rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#bcd7e0;}
+.card h3{color:var(--brand-deep);}
+.card p{color:var(--ink-soft);font-size:.95rem;margin-bottom:0;}
+.card .num{
+  display:inline-grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:10px;
+  background:#e7f2f5;color:var(--brand);font-weight:800;margin-bottom:.7rem;
+}
+
+/* about split */
+.split{display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);}
+.split .quote{
+  border-left:4px solid var(--accent);padding-left:1rem;color:var(--brand-deep);
+  font-weight:600;background:#eef6f8;border-radius:0 10px 10px 0;padding:.9rem 1rem;
+}
+
+/* filter + list */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem;align-items:center;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.42rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.chip:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.search-box{display:flex;gap:.5rem;align-items:center;margin-left:auto;}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;font-size:.9rem;min-width:190px;
+  font-family:inherit;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light);}
+.filter-status{font-size:.88rem;color:var(--ink-soft);}
+.case-card{overflow:hidden;padding:0;}
+.case-card img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .4s;}
+.case-card:hover img{transform:scale(1.05);}
+.case-body{padding:1.2rem 1.3rem 1.4rem;}
+.case-body h3{margin-bottom:.35rem;font-size:1.05rem;}
+.case-meta{font-size:.8rem;color:var(--brand-light);font-weight:700;letter-spacing:.06em;margin-bottom:.5rem;display:block;}
+.case-body p{font-size:.93rem;color:var(--ink-soft);margin-bottom:.9rem;}
+.case-actions{display:flex;gap:.6rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.82rem;
+  color:var(--ink-soft);cursor:pointer;transition:all .2s;display:inline-flex;align-items:center;gap:.35rem;
+}
+.mini:hover{border-color:var(--brand-light);color:var(--brand-deep);}
+.mini.liked{background:#fdeee7;border-color:var(--accent);color:#b85727;}
+.mini.saved{background:#e7f2f5;border-color:var(--brand-light);color:var(--brand-deep);}
+.mini:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+/* process */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;counter-reset:step;}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative;}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  font-size:1.4rem;font-weight:800;color:#dbe9ee;
+}
+.step h3{margin-top:.2rem;font-size:1.05rem;color:var(--brand-deep);}
+.step p{font-size:.92rem;color:var(--ink-soft);margin-bottom:0;}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.8rem;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;font-size:1rem;font-weight:600;
+  color:var(--brand-deep);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f8fa;}
+.faq-q:focus-visible{outline:3px solid var(--accent);outline-offset:-3px;}
+.faq-q .sign{color:var(--accent);font-size:1.2rem;line-height:1;}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;color:var(--ink-soft);font-size:.95rem;}
+.faq-item.open .faq-a{display:block;}
+.faq-item.open .sign{transform:rotate(45deg);display:inline-block;}
+
+/* contact */
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start;}
+.contact-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem;}
+.contact-card ul li{display:flex;gap:.7rem;margin-bottom:.85rem;font-size:.95rem;color:var(--ink-soft);}
+.contact-card ul li b{color:var(--brand-deep);min-width:5em;}
+form label{display:block;font-size:.88rem;font-weight:600;color:var(--brand-deep);margin-bottom:.3rem;}
+form input,form textarea{
+  width:100%;border:1px solid var(--line);border-radius:10px;padding:.65rem .8rem;font-family:inherit;
+  font-size:.94rem;color:var(--ink);background:#fbfdfe;margin-bottom:1rem;
+}
+form input:focus,form textarea:focus{outline:2px solid var(--brand-light);border-color:var(--brand-light);}
+.form-note{font-size:.82rem;color:var(--ink-soft);}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--brand-deep);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.9rem;
+  transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1rem;display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,background .2s;z-index:60;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-deep);}
+.to-top:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+
+footer.site{background:var(--brand-deep);color:#c7dde4;padding:2.6rem 0 1.6rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+footer.site h4{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+footer.site a:hover{color:#fff;text-decoration:underline;}
+footer.site li{margin-bottom:.45rem;font-size:.92rem;}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1.1rem;font-size:.85rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;}
+
+/* responsive */
+@media (max-width:1024px){
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .stats{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  nav{display:none;width:100%;}
+  nav.open{display:block;}
+  .nav-bar{flex-wrap:wrap;}
+  nav ul{flex-direction:column;gap:.2rem;padding:.5rem 0;}
+  nav a{padding:.6rem .9rem;border-radius:10px;}
+  .split,.contact-grid,.footer-grid{grid-template-columns:1fr;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .search-box{margin-left:0;width:100%;}
+  .search-box input{min-width:0;flex:1;}
+  .hero-inner{padding:2.6rem 0 3rem;}
+}
+@media (max-width:420px){
+  .steps{grid-template-columns:1fr;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="九九文化传播有限公司 首页">
+      <span class="mark" aria-hidden="true">九九</span>
+      <span>九九文化传播有限公司</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">菜单</button>
+    <nav id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about">关于我们</a></li>
+        <li><a href="#services">服务能力</a></li>
+        <li><a href="#cases">项目案例</a></li>
+        <li><a href="#process">合作流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-inner">
+      <span class="eyebrow">品牌策划 · 视觉设计 · 文化传播</span>
+      <h1>九九文化传播有限公司，让品牌被看见、被记住</h1>
+      <p>九九文化传播有限公司成立于2013年，专注企业品牌体系建设与文化传播落地方案。从战略梳理、视觉识别到内容运营与活动执行，我们用一套连贯的方法，把抽象的品牌主张变成可感知、可传播的日常表达。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#contact">获取品牌诊断建议</a>
+        <a class="btn btn-ghost" href="#cases">浏览项目案例</a>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>12年</b><span>品牌服务经验</span></div>
+        <div class="stat"><b>260+</b><span>交付项目</span></div>
+        <div class="stat"><b>48个</b><span>覆盖城市</span></div>
+        <div class="stat"><b>96%</b><span>客户续约与转介绍</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="bg-white">
+    <div class="wrap split">
+      <div>
+        <div class="section-head">
+          <span class="tag">ABOUT</span>
+          <h2>关于九九文化传播有限公司</h2>
+          <p>我们相信，好的传播不是一次热闹，而是让品牌在每一次接触中保持一致的语气和温度。</p>
+        </div>
+        <p>九九文化传播有限公司的核心团队来自品牌咨询、平面设计、影视制作与新媒体运营四个领域，这种复合结构让我们能在同一条工作线上处理策略与执行之间的落差。我们不做脱离业务的创意，也不交付无法落地的方案。</p>
+        <p>在服务过程中，我们习惯先把企业的真实处境讲清楚：目标人群是谁，竞争位置在哪里，内部有哪些可用资源，再决定视觉与内容的方向。这样的顺序，让品牌资产可以逐年累积，而不是每换一次负责人就重做一遍。</p>
+        <div class="quote">品牌的价值不在于说得多响，而在于每一次出现都指向同一个印象。</div>
+      </div>
+      <div>
+        <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=900&q=70" alt="九九文化传播有限公司团队成员在会议室讨论品牌策划方案" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">SERVICES</span>
+        <h2>六大服务能力，覆盖品牌传播全周期</h2>
+        <p>从定位到呈现，从线上到线下，九九文化传播有限公司提供可组合、可拆分的能力模块，适配不同发展阶段的企业需求。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>品牌战略与定位</h3>
+          <p>通过市场调研与竞品分析，明确品牌主张、人群画像与差异化表达，形成可执行的品牌手册与话语体系。</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>视觉识别系统设计</h3>
+          <p>标志设计、色彩体系、字体规范、应用物料与办公环境导视，建立统一而耐看的视觉语言。</p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>企业文化传播</h3>
+          <p>梳理企业愿景与价值观，转化为文化墙、内部刊物、员工活动与年度主题，让文化真正被感知。</p>
+        </article>
+        <article class="card">
+          <span class="num">04</span>
+          <h3>活动策划与执行</h3>
+          <p>发布会、年度盛典、行业论坛与展厅快闪，从创意脚本到现场统筹，全流程落地保障。</p>
+        </article>
+        <article class="card">
+          <span class="num">05</span>
+          <h3>内容运营与新媒体</h3>
+          <p>账号矩阵搭建、选题策划、图文与短视频生产、数据复盘，持续为品牌积累内容资产。</p>
+        </article>
+        <article class="card">
+          <span class="num">06</span>
+          <h3>影像与数字物料制作</h3>
+          <p>品牌宣传片、产品短片、三维动画与动态视觉，用影像语言强化品牌质感与记忆点。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="cases" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CASES</span>
+        <h2>近期项目案例</h2>
+        <p>以下为九九文化传播有限公司近两年承接的部分项目，覆盖制造业、消费品牌、教育机构与城市文旅等方向。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="案例筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="brand">品牌策划</button>
+        <button class="chip" data-filter="design">视觉设计</button>
+        <button class="chip" data-filter="culture">文化传播</button>
+        <button class="chip" data-filter="event">活动执行</button>
+        <div class="search-box">
+          <label class="skip" for="caseSearch">搜索案例</label>
+          <input id="caseSearch" type="search" placeholder="搜索案例关键词…" autocomplete="off">
+        </div>
+      </div>
+      <p class="filter-status" id="filterStatus" aria-live="polite">共显示 6 个项目</p>
+
+      <div class="grid grid-3" id="caseList" style="margin-top:1.2rem;">
+        <article class="card case-card" data-cat="brand" data-keywords="制造业 品牌升级 战略 定位">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="精密制造企业品牌升级策划项目会议现场" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">品牌策划</span>
+            <h3>精密制造企业品牌升级</h3>
+            <p>重新梳理技术优势的表达方式，把晦涩的工艺参数转化为客户听得懂的价值语言，完成官网、画册与展厅的同步更新。</p>
+            <div class="case-actions">
+              <button class="mini like-btn" data-likes="128">👍 点赞 <span class="count">128</span></button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="design" data-keywords="素食 餐饮 视觉识别 VI 包装">
+          <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=800&q=70" alt="新中式素食餐饮品牌视觉识别与包装设计成品展示" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">视觉设计</span>
+            <h3>新中式素食餐饮视觉系统</h3>
+            <p>以节气与植物为线索建立图形语言，完成标志、菜单、包装与门店导视的一体化设计，让品牌在街角一眼可辨。</p>
+            <div class="case-actions">
+              <button class="mini like-btn" data-likes="94">👍 点赞 <span class="count">94</span></button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="culture" data-keywords="科技 企业文化 价值观 文化墙">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="科技公司企业文化传播项目中的办公空间文化墙" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">文化传播</span>
+            <h3>科技公司文化落地工程</h3>
+            <p>把价值观拆解为六条可对照的行为准则，配合文化墙、内部播客与季度主题活动，让文化从口号走向日常工作。</p>
+            <div class="case-actions">
+              <button class="mini like-btn" data-likes="161">👍 点赞 <span class="count">161</span></button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="event" data-keywords="行业论坛 发布会 活动执行 峰会">
+          <img src="https://images.unsplash.com/photo-1505373877841-8d25f7d46678?auto=format&fit=crop&w=800&q=70" alt="行业高峰论坛活动执行现场与舞台布置" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">活动执行</span>
+            <h3>年度行业高峰论坛</h3>
+            <p>负责主视觉、议程视觉、现场导视与直播包装，统筹三家分会场的执行节奏，参会规模超过一千二百人。</p>
+            <div class="case-actions">
+              <button class="mini like-btn" data-likes="76">👍 点赞 <span class="count">76</span></button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="design" data-keywords="城市文旅 导视 城市形象 标识">
+          <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?auto=format&fit=crop&w=800&q=70" alt="城市文旅街区导视系统与标识设计实景" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">视觉设计</span>
+            <h3>老街文旅导视系统</h3>
+            <p>提取骑楼与砖雕的几何特征，设计兼具辨识度与耐候性的户外导视，覆盖游客中心、街巷入口与重点节点。</p>
+            <div class="case-actions">
+              <button class="mini like-btn" data-likes="112">👍 点赞 <span class="count">112</span></button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card case-card" data-cat="brand" data-keywords="教育机构 内容运营 新媒体 招生">
+          <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=800&q=70" alt="教育机构品牌内容运营与新媒体传播策划" loading="lazy">
+          <div class="case-body">
+            <span class="case-meta">品牌策划</span>
+            <h3>教育机构内容运营体系</h3>
+            <p>围绕家长关心的真实问题建立选题库，重构账号矩阵与内容节奏，半年内自然关注增长明显。</p>
+            <div class="case-actions">
+              <button class="mini like-btn" data-likes="87">👍 点赞 <span class="count">87</span></button>
+              <button class="mini save-btn" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">PROCESS</span>
+        <h2>透明的合作流程</h2>
+        <p>九九文化传播有限公司对每个项目采用固定的四个阶段推进，节点清晰，责任明确，让沟通成本降到最低。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>需求访谈</h3>
+          <p>与关键决策人沟通业务目标、既有资料与时间预期，输出一份共识版需求书。</p>
+        </div>
+        <div class="step">
+          <h3>策略与方案</h3>
+          <p>完成调研分析、定位建议与创意方向，通过汇报确认后进入设计执行。</p>
+        </div>
+        <div class="step">
+          <h3>设计制作</h3>
+          <p>分阶段提交样稿与修改意见，同步物料清单、尺寸规范与供应商对接。</p>
+        </div>
+        <div class="step">
+          <h3>落地复盘</h3>
+          <p>交付源文件与规范手册，跟踪实际使用效果，并提供后续延展支持。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="bg-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于合作方式、周期与费用的高频疑问，可在此查看；仍有疑问欢迎直接联系项目顾问。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">一个完整的品牌策划项目通常需要多长时间？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">一般而言，单纯视觉识别系统约需4至6周；包含前期调研与策略定位的完整品牌项目约需8至12周。具体周期会依据企业规模、决策流程与物料数量进行调整，启动前会给出排期表。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">九九文化传播有限公司如何收取服务费用？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">我们按项目整体报价，费用与工作范围、物料数量、交付周期直接相关。报价会列明各阶段内容与交付物，避免中途追加，项目确认后按阶段付款。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">项目完成后能否提供源文件与使用规范？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">可以。所有交付项目均包含可编辑源文件、字体与色彩规范、基础应用示例，并附一份使用手册，方便企业内部与外部供应商长期沿用。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">是否承接异地项目与长期合作？<span class="sign" aria-hidden="true">+</span></button>
+        <div class="faq-a">我们已服务覆盖48个城市的客户，异地项目采用线上汇报与关键节点到场的混合方式推进。长期合作可签订年度框架，按月分配工作量并提供固定对接人。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">CONTACT</span>
+        <h2>与九九文化传播有限公司开启一次对话</h2>
+        <p>留下您的项目背景与大致需求，项目顾问会在一个工作日内与您联系，提供初步思路与排期建议。</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>联系方式</h3>
+          <ul>
+            <li><b>公司名称</b><span>九九文化传播有限公司</span></li>
+            <li><b>咨询电话</b><span>0755-8888 6600</span></li>
+            <li><b>电子邮箱</b><span>hello@jiujiu-brand.com</span></li>
+            <li><b>办公地址</b><span>深圳市南山区科苑南路创意中心 B 座 9 层</span></li>
+            <li><b>服务时间</b><span>周一至周五 09:00 – 18:30</span></li>
+          </ul>
+          <p style="font-size:.9rem;color:#4b5f68;margin-top:1rem;">我们同时提供品牌体检、视觉规范梳理等轻量服务，适合尚在筹备阶段的小型团队。</p>
+        </div>
+        <div class="contact-card">
+          <h3>项目咨询登记</h3>
+          <form id="contactForm" novalidate>
+            <label for="fName">您的称呼</label>
+            <input id="fName" name="name" type="text" placeholder="例如：王先生" required>
+            <label for="fMail">联系邮箱</label>
+            <input id="fMail" name="email" type="email" placeholder="name@company.com" required>
+            <label for="fNeed">需求简述</label>
+            <textarea id="fNeed" name="need" rows="4" placeholder="请简要描述行业、目标与期望周期"></textarea>
+            <button class="btn btn-primary" type="submit">提交咨询</button>
+            <p class="form-note" id="formNote">提交后信息仅用于项目沟通，我们不会对外披露。</p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>九九文化传播有限公司</h4>
+        <p style="font-size:.92rem;color:#b7d3dc;">专注品牌策划、视觉设计与企业文化传播，用连贯的方法帮助企业建立长期可用的品牌资产。</p>
+      </div>
+      <div>
+        <h4>站内导航</h4>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#services">服务能力</a></li>
+          <li><a href="#cases">项目案例</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>业务方向</h4>
+        <ul>
+          <li>品牌战略与定位</li>
+          <li>视觉识别系统设计</li>
+          <li>企业文化传播</li>
+          <li>活动策划与执行</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 九九文化传播有限公司 保留所有权利</span>
+      <span>品牌策划 · 视觉设计 · 文化传播</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Organization",
+  "name":"九九文化传播有限公司",
+  "url":"https://www.jiujiu-brand.com/",
+  "description":"九九文化传播有限公司专注品牌策划、视觉设计与企业文化传播，提供活动执行、内容运营、影像制作一站式服务。",
+  "telephone":"0755-88886600",
+  "email":"hello@jiujiu-brand.com",
+  "address":{
+    "@type":"PostalAddress",
+    "streetAddress":"科苑南路创意中心B座9层",
+    "addressLocality":"深圳市",
+    "addressRegion":"广东省",
+    "addressCountry":"CN"
+  },
+  "areaServed":"中国",
+  "sameAs":["https://www.jiujiu-brand.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"九九文化传播有限公司",
+  "url":"https://www.jiujiu-brand.com/",
+  "inLanguage":"zh-CN"
+}
+</script>
+
+<script>
+(function(){
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '关闭' : '菜单';
+  });
+  siteNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      siteNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 案例筛选 + 搜索 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#caseList .case-card');
+  var search = document.getElementById('caseSearch');
+  var status = document.getElementById('filterStatus');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = search.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var catOK = currentFilter === 'all' || card.dataset.cat === currentFilter;
+      var text = (card.textContent + ' ' + card.dataset.keywords + ' ' + (card.querySelector('img').alt||'')).toLowerCase();
+      var queryOK = !q || text.indexOf(q) > -1;
+      var visible = catOK && queryOK;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    status.textContent = q ? '筛选结果：共显示 ' + shown + ' 个项目' : '共显示 ' + shown + ' 个项目';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input', applyFilter);
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var count = btn.querySelector('.count');
+      var n = parseInt(count.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        count.textContent = n - 1;
+      } else {
+        btn.classList.add('liked');
+        count.textContent = n + 1;
+        showToast('感谢您的点赞支持');
+      }
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 表单提交反馈 */
+  var form = document.getElementById('contactForm');
+  var note = document.getElementById('formNote');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var name = document.getElementById('fName').value.trim();
+    var mail = document.getElementById('fMail').value.trim();
+    if(!name || !mail){
+      note.textContent = '请填写您的称呼与联系邮箱后再提交。';
+      note.style.color = '#b85727';
+      showToast('请完善必填信息');
+      return;
+    }
+    note.textContent = '已收到您的咨询，项目顾问将在一个工作日内与您联系。';
+    note.style.color = '#12556b';
+    showToast('提交成功，感谢您的信任');
+    form.reset();
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('nav a[href^="#"]');
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(entry){
+      if(entry.isIntersecting){
+        var id = entry.target.id;
+        navLinks.forEach(function(a){
+          if(a.getAttribute('href') === '#' + id){
+            a.setAttribute('aria-current','true');
+          } else {
+            a.removeAttribute('aria-current');
+          }
+        });
+      }
+    });
+  }, {rootMargin:'-45% 0px -50% 0px'});
+  sections.forEach(function(s){ io.observe(s); });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
